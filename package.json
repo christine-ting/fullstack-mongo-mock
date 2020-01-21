@@ -4,8 +4,8 @@
   "description": "a repo to practice working with a full stack application using a nosql database",
   "main": "./server/index.js",
   "scripts": {
-    "build": "webpack -w",
-    "start": "nodemon"
+    "build": "node init && webpack -w",
+    "start": "node init && nodemon"
   },
   "repository": "https://github.com/atk1213/fullstack-mongo-mock",
   "license": "MIT",
@@ -28,6 +28,8 @@
     "path": "^0.12.7",
     "react": "^15.4.2",
     "react-dom": "^15.4.2",
-    "request": "^2.81.0"
+    "react-select": "^3.0.8",
+    "request": "^2.81.0",
+    "underscore": "^1.9.2"
   }
 }
